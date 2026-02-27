@@ -1,0 +1,50 @@
+.form {
+    background: #1c1c27;
+    border: 1px solid #2a2a3d;
+    border-radius: 12px;
+    padding: 24px;
+    max-width: 480px;
+}
+
+.form__title {
+    color: #e8e8f0;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+.form__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 14px;
+}
+
+.form__full {
+    grid-column: 1 / -1;
+}
+
+.form__btn {
+    width: 100%;
+    padding: 11px;
+    background: #6c63ff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.875rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.form__btn--loading {
+    background: #4a4580;
+    cursor: not-allowed;
+}
+
+.form__success {
+    color: #43e6b5;
+    font-size: 0.8rem;
+    margin-top: 10px;
+    text-align: center;
+}

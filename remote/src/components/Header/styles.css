@@ -1,0 +1,33 @@
+.header {
+    background: #13131a;
+    border-bottom: 1px solid #2a2a3d;
+    padding: 16px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header__logo {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #6c63ff;
+}
+
+.header__nav {
+    display: flex;
+    gap: 24px;
+}
+
+.header__link {
+    background: none;
+    border: none;
+    color: #7070a0;
+    font-size: 0.875rem;
+    cursor: pointer;
+    font-family: inherit;
+    transition: color 0.2s;
+}
+
+.header__link:hover {
+    color: #e8e8f0;
+}

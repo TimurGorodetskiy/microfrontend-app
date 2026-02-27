@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0a0a9f;
+    font-family: 'Segoe UI', sans-serif;
+    color: #e8e8f0;
+}
+
+.app {
+    min-height: 100vh;
+    background: #0a0a0f;
+    color: #e8e8f0;
+}
+
+.app__layout {
+    display: flex;
+    min-height: calc(100vh - 110px);
+}
+
+.app__main {
+    flex: 1;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.app__loading {
+    padding: 16px;
+    color: #43e6b5;
+    font-size: 0.8rem;
+}
+
+.selected-component {
+    background: #1c1c27;
+    border: 1px solid #2a2a3d;
+    border-radius: 10px;
+    padding: 18px;
+}
+
+.selected-component__label {
+    font-size: 0.65rem;
+    color: #43e6b5;
+    margin-bottom: 6px;
+}
+
+.selected-component__name {
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.selected-component__meta {
+    font-size: 0.8rem;
+    color: #7070a0;
+    margin-top: 4px;
+}
+
+.app__placeholder {
+    color: #7070a0;
+    font-size: 0.85rem;
+}

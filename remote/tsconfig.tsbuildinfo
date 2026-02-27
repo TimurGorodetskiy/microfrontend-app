@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/eventbus.ts","./src/main.tsx","./src/components/catalog/config.ts","./src/components/catalog/index.tsx","./src/components/form/index.tsx","./src/components/header/index.tsx","./src/components/input/index.tsx","./src/graphql/queries.ts","./src/types/index.ts"],"version":"5.9.3"}

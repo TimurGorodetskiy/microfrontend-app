@@ -4,7 +4,7 @@
 
 ## Стек
 - Vite + @originjs/vite-plugin-federation
-- React 18 + TypeScript
+- React 19 + TypeScript
 - Apollo Client + GraphQL
 - MSW (Mock Service Worker)
 - Mitt (Event Bus)
